@@ -679,6 +679,12 @@
         "price": 1804,
         "source": "demo",
         "url": "#"
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1831,
+        "source": "demo",
+        "url": "#"
       }
     ]
   },
@@ -1362,6 +1368,12 @@
         "price": 1738,
         "source": "demo",
         "url": "#"
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1798,
+        "source": "demo",
+        "url": "#"
       }
     ]
   },
@@ -2043,6 +2055,12 @@
       {
         "date": "2026-12-03",
         "price": 1793,
+        "source": "demo",
+        "url": "#"
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1822,
         "source": "demo",
         "url": "#"
       }
